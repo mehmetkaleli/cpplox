@@ -39,3 +39,15 @@
 
 # debug information files
 *.dwo
+
+#build
+build/
+
+#macos-specific folders
+src/lox.dSYM/
+
+# clangd cache
+.cache/
+
+# cmake 
+cmake-build-debug/
